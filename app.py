@@ -164,16 +164,16 @@ with aba2:
 
     coluna1, coluna2, coluna3 = st.columns(3)
 
-    coluna1.metric("KNN - Teste externo", "50%")
+    coluna1.metric("KNN - Teste externo", "60%")
     coluna2.metric("SVM - Teste externo", "63,33%")
     coluna3.metric("Melhor modelo", "SVM")
 
     resultados = pd.DataFrame({
         "Modelo": ["KNN", "SVM"],
-        "Teste interno (%)": [57.78, 62.22],
-        "Teste externo (%)": [50.00, 63.33]
-    })
-
+        "Teste interno (%)": [53.33, 62.22],
+        "Teste externo (%)": [60.00, 63.33]
+})
+    
     st.bar_chart(
         resultados.set_index("Modelo")
     )
