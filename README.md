@@ -68,7 +68,7 @@ O conjunto definitivo possui 150 imagens, distribuídas igualmente entre as trê
 
 Foram utilizadas 105 imagens para treinamento, 45 para teste interno e outras 30 imagens para avaliação externa.
 
-Link do dataset: a disponibilizar.
+Link do dataset: [Download do dataset utilizado no projeto](https://drive.google.com/file/d/1DQ18mNAI09zGMnB4BoQ46EdCN5tyLLEf/view?usp=sharing)
 
 ## Resultados
 
