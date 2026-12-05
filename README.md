@@ -70,7 +70,7 @@ Foram utilizadas 105 imagens para treinamento, 45 para teste interno e outras 30
 
 Link do dataset: 
 
--[Download do dataset utilizado no projeto](https://drive.google.com/file/d/1DQ18mNAI09zGMnB4BoQ46EdCN5tyLLEf/view?usp=sharing)
+- [Download do dataset utilizado no projeto](https://drive.google.com/file/d/1DQ18mNAI09zGMnB4BoQ46EdCN5tyLLEf/view?usp=sharing)
 
 ## Resultados
 
@@ -123,7 +123,13 @@ A interface permite enviar uma imagem de placa veicular e obter sua classificaç
 
 A aplicação está hospedada e pode ser acessada pelo seguinte link:
 
--[Acessar a interface interativa](https://legibilidade-placas-uece.streamlit.app/)
+- [Acessar a interface interativa](https://legibilidade-placas-uece.streamlit.app/)
 
 ## Conclusão
+
+Durante o desenvolvimento deste trabalho, foram utilizadas diferentes técnicas de processamento digital de imagens, integradas a métodos de aprendizado de máquina para a avaliação automática da legibilidade de placas veiculares.
+
+A comparação entre os classificadores KNN e SVM mostrou que o SVM apresentou melhor desempenho nas avaliações realizadas, sendo escolhido para a implementação da interface interativa. Apesar de os resultados não apresentarem uma acurácia elevada, foi possível identificar padrões que auxiliam na diferenciação das classes de legibilidade.
+
+Como possibilidade de melhoria, o projeto pode ser ampliado com uma maior quantidade e diversidade de imagens, além da utilização de novos descritores e configurações dos classificadores. Dessa forma, o trabalho demonstra o potencial da integração entre processamento digital de imagens e aprendizado de máquina na solução de problemas reais relacionados à identificação veicular.
 
