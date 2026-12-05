@@ -1,3 +1,5 @@
+# Trabalho Final - Processamento de Imagens
+
 ## Objetivo
 
 A legibilidade das placas veiculares é um fator importante em sistemas de identificação de veículos, monitoramento de trânsito e fiscalização. Entretanto, condições como desfoque, baixa qualidade da imagem e variações de contraste podem dificultar a identificação dos caracteres presentes nas placas.
