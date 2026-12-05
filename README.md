@@ -1,8 +1,12 @@
 ## Objetivo
 
-O trabalho tem como objetivo avaliar automaticamente a legibilidade de placas veiculares utilizando técnicas de processamento digital de imagens, extração de descritores e aprendizado de máquina.
+A legibilidade das placas veiculares é um fator importante em sistemas de identificação de veículos, monitoramento de trânsito e fiscalização. Entretanto, condições como desfoque, baixa qualidade da imagem e variações de contraste podem dificultar a identificação dos caracteres presentes nas placas.
 
-As imagens são classificadas em três categorias:
+Diante desse problema, o projeto tem como objetivo desenvolver um sistema capaz de avaliar automaticamente a legibilidade de placas veiculares, utilizando técnicas de processamento digital de imagens, extração de descritores e aprendizado de máquina.
+
+A proposta busca analisar as características das imagens e identificar padrões que permitam diferenciar os níveis de legibilidade, além de comparar o desempenho dos classificadores KNN e SVM nessa tarefa. O sistema também conta com uma interface interativa que permite aplicar o modelo desenvolvido em novas imagens.
+
+Ao final do processamento, as imagens são classificadas em três categorias:
 
 - Legível;
 - Parcialmente legível;
@@ -24,31 +28,13 @@ O projeto foi desenvolvido a partir das seguintes etapas:
 
 ## Técnicas utilizadas
 
-### Transformações no domínio espacial
+Durante o desenvolvimento do projeto, foram utilizadas técnicas de processamento digital de imagens para auxiliar na avaliação da legibilidade das placas veiculares. Inicialmente, foram utilizadas as coordenadas presentes nos arquivos XML do dataset para localizar e recortar as placas, permitindo trabalhar apenas com a região de interesse da imagem.
 
-Foram utilizadas para modificar a qualidade visual das placas e simular diferentes condições de legibilidade.
+Para simular diferentes condições de legibilidade, foram aplicadas transformações no domínio espacial, utilizando o filtro gaussiano implementado manualmente por meio da convolução, com máscaras de tamanho 5×5 e 15×15 e preenchimento reflexivo nas bordas. Essas máscaras foram utilizadas para gerar diferentes níveis de desfoque. Também foram realizadas transformações pontuais nos valores de intensidade dos pixels, reduzindo o contraste entre os caracteres e o fundo das placas.
 
-### Filtro gaussiano
+Na etapa de extração de características, as imagens foram convertidas para escala de cinza, simplificando o processamento. A partir disso, foram calculados nove descritores: média, variância, desvio padrão, valor mínimo, valor máximo, amplitude, entropia e diferenças médias horizontais e verticais entre pixels vizinhos. A entropia foi calculada a partir do histograma de intensidades, utilizando uma implementação própria. Essas características permitiram representar numericamente aspectos como intensidade, contraste e variação dos pixels, sendo utilizadas posteriormente como entrada dos classificadores.
 
-Foi implementado manualmente para simular diferentes níveis de desfoque, representando situações em que os caracteres das placas apresentam dificuldade de visualização.
-
-### Alterações de intensidade
-
-Foram utilizadas para simular condições desfavoráveis de visualização, reduzindo a distinção entre os caracteres e o fundo da placa.
-
-### Conversão para escala de cinza
-
-Essa técnica foi utilizada para simplificar o processamento e facilitar a extração das características, sem depender das informações de cor.
-
-### Entropia
-
-Foi implementada manualmente para auxiliar na identificação das diferenças entre placas com diferentes níveis de legibilidade.
-
-### Descritores estatísticos
-
-Foram utilizados nove descritores: média, variância, desvio padrão, valor mínimo, valor máximo, amplitude, entropia e diferenças horizontais e verticais entre pixels vizinhos.
-
-Esses descritores permitem representar cada imagem por meio de valores numéricos relacionados à intensidade, ao contraste e à variação dos pixels. Foram utilizados como entrada dos classificadores.
+Também foi realizada uma comparação visual e quantitativa entre as imagens geradas pelo filtro gaussiano manual e as imagens existentes no dataset, utilizando a diferença média absoluta entre os pixels para avaliar a proximidade dos resultados obtidos.
 
 ## Aprendizado de máquina e avaliação dos modelos
 
@@ -133,7 +119,9 @@ Abra o arquivo `processamento_placas.ipynb`.
 
 A interface permite enviar uma imagem de placa veicular e obter sua classificação de acordo com o nível de legibilidade.
 
-Link da aplicação:https://legibilidade-placas-uece.streamlit.app/
+A aplicação está hospedada e pode ser acessada pelo seguinte link:
+
+[Acessar a interface interativa](https://legibilidade-placas-uece.streamlit.app/)
 
 ## Conclusão
 
