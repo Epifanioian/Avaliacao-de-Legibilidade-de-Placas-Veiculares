@@ -28,6 +28,18 @@ O projeto foi desenvolvido a partir das seguintes etapas:
 - Avaliação dos resultados.
 - Desenvolvimento de uma interface interativa.
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7e70e687-1d14-4f11-ad77-d2f1abd77a7a" width="500" alt="Localização da placa veicular">
+  <p><em>Localização da placa veicular utilizando as coordenadas do arquivo XML.</em></p>
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/cba5facf-98c0-4678-962a-1c51a5cca3eb" width="500" alt="Placa veicular recortada">
+  <p><em>Recorte da região de interesse para o processamento da placa veicular.</em></p>
+</div>
+
+
+
 ## Técnicas utilizadas
 
 Durante o desenvolvimento do projeto, foram utilizadas técnicas de processamento digital de imagens para auxiliar na avaliação da legibilidade das placas veiculares. Inicialmente, foram utilizadas as coordenadas presentes nos arquivos XML do dataset para localizar e recortar as placas, permitindo trabalhar apenas com a região de interesse da imagem.
@@ -37,6 +49,12 @@ Para simular diferentes condições de legibilidade, foram aplicadas transforma�
 Na etapa de extração de características, as imagens foram convertidas para escala de cinza, simplificando o processamento. A partir disso, foram calculados nove descritores: média, variância, desvio padrão, valor mínimo, valor máximo, amplitude, entropia e diferenças médias horizontais e verticais entre pixels vizinhos. A entropia foi calculada a partir do histograma de intensidades, utilizando uma implementação própria. Essas características permitiram representar numericamente aspectos como intensidade, contraste e variação dos pixels, sendo utilizadas posteriormente como entrada dos classificadores.
 
 Também foi realizada uma comparação visual e quantitativa entre as imagens geradas pelo filtro gaussiano manual e as imagens existentes no dataset, utilizando a diferença média absoluta entre os pixels para avaliar a proximidade dos resultados obtidos.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4aed2ee8-f6d4-4b25-ba6e-56453b9b39a6" width="500" alt="Comparação do filtro gaussiano">
+  <p><em>Comparação visual entre as imagens do dataset e os resultados obtidos com a aplicação do filtro gaussiano manual.</em></p>
+</div>
+
 
 ## Aprendizado de máquina e avaliação dos modelos
 
@@ -105,6 +123,12 @@ A tabela abaixo apresenta os requisitos técnicos do trabalho e como foram atend
 
 O SVM apresentou os melhores resultados nas três avaliações, sendo escolhido para utilização na interface interativa.
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f11d75fa-90fe-460f-bc44-5fff4bb3a108" width="700" alt="Matrizes de confusão">
+  <p><em>Matrizes de confusão dos classificadores KNN e SVM nos testes internos e externos.</em></p>
+</div>
+
+
 ## Estrutura do repositório
 
 ```text
@@ -147,6 +171,12 @@ A interface permite enviar uma imagem de placa veicular e obter sua classificaç
 A aplicação está hospedada e pode ser acessada pelo seguinte link:
 
 - [Acessar a interface interativa](https://legibilidade-placas-uece.streamlit.app/)
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6c155ddb-85c9-4875-9081-3d72bdb04147" width="900" alt="Interface interativa do sistema">
+  <p><em>Interface interativa para avaliação automática da legibilidade de placas veiculares.</em></p>
+</div>
+
 
 ## Conclusão
 
