@@ -40,25 +40,13 @@ Também foi realizada uma comparação visual e quantitativa entre as imagens ge
 
 ## Aprendizado de máquina e avaliação dos modelos
 
-### KNN (K-Nearest Neighbors)
+Após a extração dos descritores das imagens, foram utilizados dois algoritmos de aprendizado de máquina, KNN (K-Nearest Neighbors) e SVM (Support Vector Machine), com o objetivo de classificar as placas veiculares de acordo com seus níveis de legibilidade.
 
-O KNN é um algoritmo de classificação que considera a proximidade entre as características de uma amostra e as amostras conhecidas. Foi utilizado para classificar as placas com base na semelhança entre seus descritores.
+O KNN realiza a classificação com base na semelhança entre as características das imagens, considerando as amostras mais próximas. Já o SVM busca estabelecer fronteiras de separação entre as diferentes classes. A utilização desses dois algoritmos permitiu comparar diferentes abordagens de classificação aplicadas ao mesmo conjunto de dados.
 
-### SVM (Support Vector Machine)
+Durante o treinamento, foi utilizada a validação cruzada para avaliar o desempenho dos modelos em diferentes divisões dos dados. Também foi realizada a otimização dos hiperparâmetros, testando diferentes configurações dos classificadores para identificar aquelas que apresentavam os melhores resultados.
 
-O SVM é um algoritmo de classificação que busca estabelecer fronteiras de separação entre diferentes classes. Foi utilizado como alternativa ao KNN, permitindo comparar o desempenho dos dois classificadores na avaliação da legibilidade.
-
-### Validação cruzada
-
-A validação cruzada consiste em realizar diferentes divisões dos dados de treinamento para avaliar o desempenho dos classificadores. Foi utilizada para obter uma avaliação mais consistente dos modelos.
-
-### Otimização de hiperparâmetros
-
-Consiste em testar diferentes configurações dos classificadores para identificar aquelas que apresentam melhor desempenho. Foi utilizada para melhorar os resultados do KNN e do SVM.
-
-### Matrizes de confusão
-
-As matrizes de confusão permitem visualizar os acertos e erros dos classificadores em cada categoria. Foram utilizadas para identificar quais níveis de legibilidade apresentaram maior dificuldade de classificação.
+Para avaliar o desempenho dos modelos, foram utilizadas as acurácias e as matrizes de confusão, permitindo analisar os acertos, os erros e as dificuldades de classificação em cada categoria de legibilidade. Além dos testes internos, foi utilizado um conjunto de imagens externas para avaliar o comportamento dos classificadores diante de imagens que não participaram do treinamento.
 
 ## Dataset
 
@@ -73,6 +61,39 @@ Foram utilizadas 105 imagens para treinamento, 45 para teste interno e outras 30
 Link do dataset: 
 
 - [Download do dataset utilizado no projeto](https://drive.google.com/file/d/1DQ18mNAI09zGMnB4BoQ46EdCN5tyLLEf/view?usp=sharing)
+
+## Requisitos
+
+A tabela abaixo apresenta os requisitos técnicos do trabalho e como foram atendidos durante o desenvolvimento do projeto.
+
+<div align="center">
+
+| Requisito | Como foi cumprido |
+|:---|:---|
+| Dataset relacionado ao tema escolhido | Construção de um conjunto de 150 imagens de placas veiculares, utilizando imagens de diferentes fontes e imagens submetidas a transformações para representar diferentes níveis de legibilidade. |
+| Pelo menos uma técnica de transformação de imagem | Aplicação do filtro gaussiano no domínio espacial e de transformações pontuais nos valores de intensidade dos pixels. |
+| Implementação manual das principais técnicas | Implementação própria do filtro gaussiano por convolução, utilizando máscaras 5×5 e 15×15 e preenchimento reflexivo nas bordas. |
+| Técnica de compressão ou análise descritiva da informação | Cálculo manual da entropia e extração de descritores estatísticos das imagens. |
+| Pipeline de aprendizado visual | Utilização dos classificadores KNN e SVM para avaliar os níveis de legibilidade das placas veiculares. |
+| Processamento das imagens do dataset | Extração dos nove descritores das 150 imagens do conjunto definitivo e das 30 imagens de teste externo. |
+| Utilização das características em modelos de aprendizado de máquina | Os nove descritores extraídos das imagens foram utilizados como entrada dos classificadores KNN e SVM. |
+| Apresentação de resultados visuais e quantitativos | Apresentação de imagens processadas, comparações visuais, acurácias e matrizes de confusão. |
+| Estudo da variação dos hiperparâmetros | Utilização do GridSearchCV para testar diferentes configurações do KNN e do SVM, com validação cruzada em cinco divisões agrupadas. |
+| Análise e interpretação dos resultados | Comparação do desempenho dos classificadores nos testes internos e externos, identificando o modelo com melhor desempenho. |
+
+</div>
+
+## Requisitos adicionais (Bônus)
+
+<div align="center">
+
+| Requisito | Como foi atendido |
+|:---|:---|
+| Interface interativa hospedada | Desenvolvimento de uma aplicação utilizando Streamlit, disponibilizada para acesso online. |
+| Comparação entre múltiplas técnicas | Comparação entre os classificadores KNN e SVM por meio de acurácias e matrizes de confusão. |
+| Aplicação funcional | Desenvolvimento de um sistema que permite o envio de imagens de placas veiculares e a classificação automática de sua legibilidade. |
+
+</div>
 
 ## Resultados
 
@@ -134,4 +155,11 @@ Durante o desenvolvimento deste trabalho, foram utilizadas diferentes técnicas 
 A comparação entre os classificadores KNN e SVM mostrou que o SVM apresentou melhor desempenho nas avaliações realizadas, sendo escolhido para a implementação da interface interativa. Apesar de os resultados não apresentarem uma acurácia elevada, foi possível identificar padrões que auxiliam na diferenciação das classes de legibilidade.
 
 Como possibilidade de melhoria, o projeto pode ser ampliado com uma maior quantidade e diversidade de imagens, além da utilização de novos descritores e configurações dos classificadores. Dessa forma, o trabalho demonstra o potencial da integração entre processamento digital de imagens e aprendizado de máquina na solução de problemas reais relacionados à identificação veicular.
+
+## Artigo e apresentação
+
+Além da implementação do sistema, o projeto conta com um artigo científico no formato SBC e uma apresentação de slides, abordando a metodologia, as técnicas utilizadas, os experimentos realizados e a análise dos resultados.
+
+- [Acessar o artigo científico](documentacao/artigo.pdf)
+- [Acessar os slides da apresentação](documentacao/slides.pdf)
 
