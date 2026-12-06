@@ -190,6 +190,6 @@ Como possibilidade de melhoria, o projeto pode ser ampliado com uma maior quanti
 
 Além da implementação do sistema, o projeto conta com um artigo científico no formato SBC e uma apresentação de slides, abordando a metodologia, as técnicas utilizadas, os experimentos realizados e a análise dos resultados.
 
-- [Acessar o artigo científico](documentacao/artigo.pdf)
+- [Acessar o artigo científico](https://drive.google.com/file/d/1HXX1ZCKywu_LfSU19Fay7zzT9l6Pr8NE/view?usp=sharing)
 - [Acessar os slides da apresentação](https://drive.google.com/file/d/1oOn1VjWnd-8dMs8Qi_4LtME3nCDq0dEj/view?usp=sharing)
 
