@@ -199,7 +199,7 @@ Além da implementação do sistema, o projeto conta com um artigo científico n
 
 Para facilitar a consulta ao código-fonte, também foi disponibilizada uma versão do notebook em formato PDF.
 
-- [Acessar o notebook completo em PDF](https://drive.google.com/file/d/12RjVkZ7_GrGodOaOU4LxjzQiBbl3N-Wa/view?usp=sharing)
+- [Acessar o notebook completo em PDF]([https://drive.google.com/file/d/12RjVkZ7_GrGodOaOU4LxjzQiBbl3N-Wa/view?usp=sharing](https://drive.google.com/file/d/12RjVkZ7_GrGodOaOU4LxjzQiBbl3N-Wa/view?usp=sharing))
 
 ## Voltar ao Início
 <p align="center"><a href="#top">Voltar ao topo</a></p>
